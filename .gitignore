@@ -1,0 +1,4 @@
+.vercel
+.env*
+old/
+.DS_Store
