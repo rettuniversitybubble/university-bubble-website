@@ -16,6 +16,8 @@
 .lock {
   position: relative;
   min-height: 100svh;
+  padding: 96px 0 56px;
+  box-sizing: border-box;
   overflow: hidden;
   display: grid;
   place-items: center;
@@ -52,7 +54,7 @@
 .lock h1 {
   pointer-events: none; user-select: none;
   font-family: var(--display);
-  font-size: clamp(4.5rem, 15vw, 12rem);
+  font-size: clamp(3.2rem, min(15vw, 24svh), 14rem);
   font-weight: 900; text-transform: uppercase;
   line-height: .82; letter-spacing: -0.01em;
   margin: 0 0 28px;
@@ -110,15 +112,16 @@
 }
 
 /* closing footer */
+.outro .wrap { container-type: inline-size; }
 .outro { border-top: 1px solid var(--edge); padding: 72px 0 32px; overflow: hidden; }
 .outro-cols { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 48px; }
 .outro h3 { font-size: .8rem; text-transform: uppercase; letter-spacing: .12em; color: var(--orange); margin-bottom: 12px; }
 .outro p { color: var(--dim); margin: 0; line-height: 1.9; }
-.outro a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--edge); }
+.outro a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--edge); display: inline-block; padding: 8px 0 2px; }
 .outro a:hover { border-bottom-color: var(--orange); color: var(--ink); }
 .outro .wordmark {
   font-family: var(--display); font-weight: 900; text-transform: uppercase;
-  font-size: clamp(2.5rem, 12vw, 10rem); line-height: .8;
+  font-size: 13.6cqw; line-height: .8;
   margin: 72px 0 24px; white-space: nowrap;
   color: transparent; -webkit-text-stroke: 1.5px rgba(232,119,34,.55);
 }
